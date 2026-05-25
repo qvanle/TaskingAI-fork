@@ -1,0 +1,12 @@
+# Environment files
+.env
+.env.*
+
+# Local/runtime data
+tmp/
+*.log
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
